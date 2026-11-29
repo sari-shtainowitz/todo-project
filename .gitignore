@@ -1,0 +1,16 @@
+# Node / React
+node_modules/
+build/
+_backup/
+npm-debug.log*
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+appsettings.Development.json
+
+# Secrets
+.env.local
+render-services-api/.env
